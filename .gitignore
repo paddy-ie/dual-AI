@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local secrets
+.env
+
+# Runtime output
+runs/
+
+# Temporary files
+.gitignore.tmp
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
